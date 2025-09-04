@@ -1,0 +1,47 @@
+Country Code,Country Name,RegionalMember,Population_Millions,GDP_USD_Billions,Sub_Region
+ARM,Armenia,Armenia,3.0,13.7,Central Asia
+AZE,Azerbaijan,Azerbaijan,10.1,54.6,Central Asia
+GEO,Georgia,Georgia,3.7,18.6,Central Asia
+KAZ,Kazakhstan,Kazakhstan,19.4,197.1,Central Asia
+KGZ,Kyrgyz Republic,Kyrgyz Republic,6.6,8.5,Central Asia
+TJK,Tajikistan,Tajikistan,9.5,8.7,Central Asia
+TKM,Turkmenistan,Turkmenistan,6.0,50.0,Central Asia
+UZB,Uzbekistan,Uzbekistan,34.9,69.2,Central Asia
+HKG,Hong Kong China,"Hong Kong, China",7.5,365.0,East Asia
+MNG,Mongolia,Mongolia,3.3,15.7,East Asia
+CHN,China,People's Republic of China,1439.3,17734.1,East Asia
+KOR,South Korea,Republic of Korea,51.3,1810.0,East Asia
+TWN,Taiwan,"Taipei,China",23.8,790.0,East Asia
+AFG,Afghanistan,Afghanistan,38.9,19.8,South Asia
+BGD,Bangladesh,Bangladesh,164.7,460.2,South Asia
+BTN,Bhutan,Bhutan,0.8,2.5,South Asia
+IND,India,India,1380.0,3385.0,South Asia
+MDV,Maldives,Maldives,0.5,5.7,South Asia
+NPL,Nepal,Nepal,29.1,36.3,South Asia
+PAK,Pakistan,Pakistan,220.9,347.0,South Asia
+LKA,Sri Lanka,Sri Lanka,21.4,84.0,South Asia
+BRN,Brunei,Brunei Darussalam,0.4,13.5,Southeast Asia
+KHM,Cambodia,Cambodia,16.7,27.1,Southeast Asia
+IDN,Indonesia,Indonesia,273.5,1289.4,Southeast Asia
+LAO,Laos,Lao People's Dem. Rep.,7.3,19.1,Southeast Asia
+MYS,Malaysia,Malaysia,32.4,432.3,Southeast Asia
+MMR,Myanmar,Myanmar,54.4,76.1,Southeast Asia
+PHL,Philippines,Philippines,109.6,394.1,Southeast Asia
+SGP,Singapore,Singapore,5.9,396.9,Southeast Asia
+THA,Thailand,Thailand,69.8,543.5,Southeast Asia
+TLS,Timor-Leste,Timor-Leste,1.3,1.7,Southeast Asia
+VNM,Vietnam,Viet Nam,97.3,408.8,Southeast Asia
+COO,Cook Islands,Cook Islands,0.02,0.3,The Pacific
+FSM,Micronesia,Federated States of Micronesia,0.1,0.4,The Pacific
+FJI,Fiji,Fiji,0.9,5.5,The Pacific
+KIR,Kiribati,Kiribati,0.1,0.2,The Pacific
+MHL,Marshall Islands,Marshall Islands,0.06,0.2,The Pacific
+NRU,Nauru,Nauru,0.01,0.1,The Pacific
+NIU,Niue,Niue,0.002,0.02,The Pacific
+PLW,Palau,Palau,0.02,0.3,The Pacific
+PNG,Papua New Guinea,Papua New Guinea,8.9,25.5,The Pacific
+WSM,Samoa,Samoa,0.2,0.9,The Pacific
+SLB,Solomon Islands,Solomon Islands,0.7,1.6,The Pacific
+TON,Tonga,Tonga,0.1,0.5,The Pacific
+TUV,Tuvalu,Tuvalu,0.01,0.06,The Pacific
+VUT,Vanuatu,Vanuatu,0.3,1.0,The Pacific
